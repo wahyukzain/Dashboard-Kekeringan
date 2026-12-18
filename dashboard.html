@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistem Pemantauan Kekeringan Real-Time (NDDI Model)</title>
+    <title>Peta Indikator Kekeringan NDDI (Data Arsip MODIS 2020–2024)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -12,7 +12,7 @@
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <meta name="description"
-        content="Dashboard profesional pemantauan kekeringan menggunakan model NDDI dengan data satelit Landsat/MODIS.">
+        content="Dasbor edukasi indikator kekeringan NDDI dari data arsip satelit MODIS 2020–2024.">
 </head>
 
 <body>
@@ -24,7 +24,7 @@
                 <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 10px;">
                     <span class="brand-name">DroughtMap Edu</span>
                     <span class="separator">|</span>
-                    <span class="title-text">Peta Edukasi Pemantauan Kekeringan Berbasis Data Geospasial</span>
+                    <span class="title-text">Peta Edukasi Indikator Kekeringan Berbasis Data Geospasial</span>
                 </a>
             </h1>
             <!-- Subtitle optional or removed since title is long/detailed now, let's keep it specific but simple -->
@@ -61,7 +61,7 @@
         <section class="methodology">
             <h2>Metodologi</h2>
             <p>
-                Platform ini menggunakan citra satelit <strong>Landsat</strong> dan <strong>MODIS</strong> yang diproses
+                Platform ini menggunakan citra satelit <strong>MODIS</strong> (MOD13Q1, 250 m) yang diproses
                 melalui
                 <strong>Google Earth Engine</strong> untuk menghitung indeks kekeringan menggunakan model <em>Normalized
                     Difference Drought Index (NDDI)</em>.
@@ -69,7 +69,7 @@
         </section>
 
         <div class="footer-info">
-            Data Source: Landsat/MODIS via Google Earth Engine | NDDI Model
+            Data Source: MODIS MOD13Q1 via Google Earth Engine | NDDI
         </div>
     </main>
 
