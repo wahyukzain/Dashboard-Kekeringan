@@ -1,10 +1,10 @@
 # DroughtMap Edu
-**Peta Edukasi Pemantauan Kekeringan Berbasis Data Geospasial**
+**Peta Edukasi Indikator Kekeringan Berbasis Data Geospasial**
 
-Website ini dalah dashboard interaktif untuk memantau kekeringan secara real-time menggunakan model NDDI (Normalized Difference Drought Index) dengan data satelit Landsat dan MODIS melalui Google Earth Engine.
+Website ini adalah dasbor interaktif untuk mempelajari indikator kekeringan NDDI (Normalized Difference Drought Index) dari data arsip citra satelit MODIS (MOD13Q1, 2020–2024) yang diolah melalui Google Earth Engine. Peta menampilkan data arsip, bukan pemantauan waktu nyata.
 
 ## Fitur Utama
-- **Real-time Monitoring:** Integrasi langsung dengan Google Earth Engine.
+- **Data Arsip MODIS 2020–2024:** Peta NDDI bulanan dan grafik satu tahun diolah langsung di Google Earth Engine.
 - **Tampilan Profesional:** Desain "Geospatial" dengan tema gelap dan animasi interaktif.
 - **Responsif:** Tampilan optimal di Desktop (Single View) dan Mobile (Scrollable).
 
