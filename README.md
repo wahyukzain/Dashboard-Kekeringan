@@ -6,6 +6,8 @@
 [![Portal](https://img.shields.io/badge/Portal-GitHub%20Pages-0b7285)](https://wahyukzain.github.io/Dashboard-Kekeringan/)
 [![GEE App](https://img.shields.io/badge/Peta%20%2F%20Map-Google%20Earth%20Engine-2f9e44)](https://ee-kurniawanwahyu669.projects.earthengine.app/view/dashboard-kekeringan)
 ![Data](https://img.shields.io/badge/Data-MODIS%20MOD13Q1%202020%E2%80%932024-e67e22)
+[![Kode: MIT](https://img.shields.io/badge/Kode%20%2F%20Code-MIT-blue)](LICENSE)
+[![Konten: CC BY 4.0](https://img.shields.io/badge/Konten%20%2F%20Content-CC%20BY%204.0-lightgrey)](LICENSE-CONTENT.md)
 
 **Bahasa:** [Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
 
@@ -95,6 +97,17 @@ Untuk setiap komposit, NDWI dan NDDI dihitung sebagai berikut (Gu et al., 2007),
 
 Empat bulan pada peta ditetapkan peneliti mengikuti musim kemarau Indonesia bagian selatan, yang berlangsung sekitar Mei sampai September dan paling kering pada Juli sampai September (Aldrian & Susanto, 2003). Bulan-bulan itu tidak diturunkan dari data hujan setempat.
 
+### Skrip GEE dan data uji waktu
+
+| File | Isi |
+| --- | --- |
+| [`gee/skrip_gee_dashboard_kekeringan.js`](gee/skrip_gee_dashboard_kekeringan.js) | Skrip lengkap GEE App yang dipakai siswa |
+| [`gee/uji_waktu_respons.js`](gee/uji_waktu_respons.js) | Uji waktu respons server di GEE Code Editor (Bagian A) |
+| [`gee/aplikasi_uji_waktu_hp.js`](gee/aplikasi_uji_waktu_hp.js) | Salinan uji aplikasi dengan pencatat waktu otomatis untuk ponsel (Bagian B) |
+| [`data/`](data/) | Hasil mentah kedua uji (CSV) beserta kondisi uji dan keterangan kolom |
+
+Untuk menjalankan atau memeriksa skrip, buka https://code.earthengine.google.com dengan akun GEE, buat skrip baru, tempel isi file, lalu tekan **Run**. Siswa tidak perlu melakukan ini karena mereka memakai GEE App yang sudah diterbitkan.
+
 ### Batasan
 
 - **Data arsip.** Peta menampilkan observasi yang sudah tersimpan, bukan pemantauan waktu nyata.
@@ -110,7 +123,7 @@ Media ini dikembangkan dengan model ADDIE pada tahun 2026. Satu ahli media dan s
 
 ### Versi
 
-Repositori ini memuat satu versi terkini tanpa rilis terpisah. Revisi setelah uji coba mengubah panel kontrol peta dan gambar portal, tetapi tidak mengubah pengolahan data. Pada 18 Desember 2026 teks portal diperbaiki agar sesuai dengan data yang dipakai, yaitu data arsip MODIS, juga tanpa mengubah pengolahan data. Versi ini dipakai untuk uji waktu respons pada 17 Desember 2026.
+Repositori ini memuat satu versi terkini tanpa rilis terpisah. Revisi setelah uji coba mengubah panel kontrol peta dan gambar portal, tetapi tidak mengubah pengolahan data. Pada 18 Desember 2026 teks portal diperbaiki agar sesuai dengan data yang dipakai, yaitu data arsip MODIS, dua tautan foto di halaman mitigasi diperbaiki, dan skrip GEE, data uji waktu, serta lisensi ditambahkan, tanpa mengubah pengolahan data. Uji waktu respons pada 17 Desember 2026 memakai pengolahan data yang sama.
 
 ### Struktur repositori
 
@@ -126,6 +139,10 @@ Dashboard-Kekeringan/
 ├── materi.js         Interaksi halaman materi
 ├── *.css             Gaya tampilan tiap halaman
 ├── assets/images/    Gambar yang dipakai halaman portal
+├── gee/              Skrip GEE App dan skrip uji waktu respons
+├── data/             Hasil uji waktu respons (CSV) dan keterangannya
+├── LICENSE           Lisensi MIT untuk kode
+├── LICENSE-CONTENT.md  Lisensi CC BY 4.0 untuk konten
 └── *.png, *.jpeg     Salinan gambar di folder utama (tidak dirujuk halaman)
 ```
 
@@ -166,7 +183,9 @@ Jika Anda memakai portal atau peta ini, mohon sitasi sebagai berikut. Sitasi art
 
 ### Lisensi
 
-Repositori ini belum memiliki berkas lisensi, sehingga hak cipta kode, teks, dan foto tetap milik pengembang. Untuk pemakaian ulang, hubungi pengembang melalui [GitHub](https://github.com/wahyukzain). Data MODIS dan batas FAO GAUL tunduk pada ketentuan penggunaan dari penyedianya masing-masing.
+- **Kode** (HTML, CSS, JavaScript, dan skrip GEE): [MIT](LICENSE).
+- **Konten** (teks materi dan petunjuk, README, data uji waktu, dan gambar buatan pengembang): [CC BY 4.0](LICENSE-CONTENT.md).
+- **Tidak termasuk:** foto anggota tim, logo, gambar dari pihak lain, data MODIS, batas FAO GAUL, peta dasar Google, serta pustaka dan fon pihak ketiga. Bagian ini tetap mengikuti hak cipta atau ketentuan pemiliknya. Rinciannya ada di [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
 
 ### Tim
 
@@ -267,6 +286,17 @@ For each composite, NDWI and NDDI are computed as follows (Gu et al., 2007), whe
 
 The four months were set by the researcher to follow the dry season of southern Indonesia, which lasts from about May to September and is driest from July to September (Aldrian & Susanto, 2003). They were not derived from local rainfall data.
 
+### GEE scripts and response-time data
+
+| File | Content |
+| --- | --- |
+| [`gee/skrip_gee_dashboard_kekeringan.js`](gee/skrip_gee_dashboard_kekeringan.js) | Full script of the GEE App used by students |
+| [`gee/uji_waktu_respons.js`](gee/uji_waktu_respons.js) | Server response-time test in the GEE Code Editor (Part A) |
+| [`gee/aplikasi_uji_waktu_hp.js`](gee/aplikasi_uji_waktu_hp.js) | Test copy of the application with an automatic timer for smartphones (Part B) |
+| [`data/`](data/) | Raw results of both tests (CSV), with test conditions and column descriptions |
+
+To run or inspect a script, open https://code.earthengine.google.com with a GEE account, create a new script, paste the file contents and press **Run**. Students do not need to do this, because they use the published GEE App.
+
 ### Limitations
 
 - **Archived data.** The map shows stored observations, not real-time monitoring.
@@ -282,7 +312,7 @@ The medium was developed with the ADDIE model in 2026. One media expert and one 
 
 ### Version
 
-This repository holds a single current version without separate releases. Revisions after the trial changed the map's control panel and the portal images but not the data processing. On 18 December 2026 the portal text was corrected to match the data used, namely archived MODIS data, again without changing the data processing. This version was used for the response-time tests on 17 December 2026.
+This repository holds a single current version without separate releases. Revisions after the trial changed the map's control panel and the portal images but not the data processing. On 18 December 2026 the portal text was corrected to match the data used, namely archived MODIS data, two photo links on the mitigation page were fixed, and the GEE scripts, response-time data and licenses were added, without changing the data processing. The response-time tests on 17 December 2026 used the same data processing.
 
 ### Repository structure
 
@@ -298,6 +328,10 @@ Dashboard-Kekeringan/
 ├── materi.js         Interactions on the materials page
 ├── *.css             Page styles
 ├── assets/images/    Images used by the portal pages
+├── gee/              GEE App script and response-time test scripts
+├── data/             Response-time results (CSV) and their description
+├── LICENSE           MIT license for the code
+├── LICENSE-CONTENT.md  CC BY 4.0 license for the content
 └── *.png, *.jpeg     Copies of images in the root folder (not referenced by pages)
 ```
 
@@ -334,7 +368,9 @@ See the list under [Sumber data dan rujukan](#sumber-data-dan-rujukan) above. It
 
 ### License
 
-This repository does not yet include a license file, so copyright in the code, text and photographs remains with the developer. For reuse, contact the developer through [GitHub](https://github.com/wahyukzain). MODIS data and FAO GAUL boundaries are subject to the terms of use of their providers.
+- **Code** (HTML, CSS, JavaScript and GEE scripts): [MIT](LICENSE).
+- **Content** (reading materials and guides, READMEs, response-time data and images created by the developer): [CC BY 4.0](LICENSE-CONTENT.md).
+- **Excluded:** photographs of the team, the logo, third-party images, MODIS data, FAO GAUL boundaries, Google basemaps and third-party libraries and fonts. These remain subject to the copyright or terms of their owners. See [LICENSE-CONTENT.md](LICENSE-CONTENT.md) for details.
 
 ### Team
 
