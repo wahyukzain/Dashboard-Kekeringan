@@ -4,7 +4,6 @@
 *An educational map of the NDDI drought indicator, built on Google Earth Engine, for senior secondary geography*
 
 [![Portal](https://img.shields.io/badge/Portal-GitHub%20Pages-0b7285)](https://wahyukzain.github.io/Dashboard-Kekeringan/)
-[![GEE App](https://img.shields.io/badge/Peta%20%2F%20Map-Google%20Earth%20Engine-2f9e44)](https://ee-kurniawanwahyu669.projects.earthengine.app/view/dashboard-kekeringan)
 ![Data](https://img.shields.io/badge/Data-MODIS%20MOD13Q1%202020%E2%80%932024-e67e22)
 [![Kode: MIT](https://img.shields.io/badge/Kode%20%2F%20Code-MIT-blue)](LICENSE)
 [![Konten: CC BY 4.0](https://img.shields.io/badge/Konten%20%2F%20Content-CC%20BY%204.0-lightgrey)](LICENSE-CONTENT.md)
@@ -33,7 +32,6 @@ Ada tiga cakupan wilayah yang perlu dibedakan:
 | Sumber | Alamat |
 | --- | --- |
 | Portal DroughtMap Edu | https://wahyukzain.github.io/Dashboard-Kekeringan/ |
-| Peta interaktif (GEE App) | https://ee-kurniawanwahyu669.projects.earthengine.app/view/dashboard-kekeringan |
 | Kode sumber portal | https://github.com/wahyukzain/Dashboard-Kekeringan |
 
 ### Halaman portal
@@ -50,7 +48,7 @@ Ada tiga cakupan wilayah yang perlu dibedakan:
 
 ### Cara memakai peta
 
-1. Buka halaman **Dashboard Peta** di portal, atau buka GEE App langsung.
+1. Buka halaman **Dashboard Peta** di portal.
 2. **Langkah 1, pilih periode.** Pilih tahun (2020–2024) dan salah satu dari empat bulan: Mei (awal kemarau), Agustus (awal puncak kemarau), September (bulan paling kering), atau Oktober (akhir kemarau).
 3. **Langkah 2, pilih lokasi.** Pilih *Seluruh Jawa Timur* atau satu kabupaten/kota, lalu tekan **TAMPILKAN KONDISI WILAYAH**. Warna merah menunjukkan NDDI tinggi (lebih kering), dan hijau menunjukkan NDDI rendah (lebih basah).
 4. **Langkah 3, ambil sampel area.** Gambar area dengan tombol **Kotak** atau **Polygon**. Tekan **Geser Peta** untuk menggeser peta tanpa menggambar, dan **Hapus Kotak** untuk mengulang.
@@ -160,16 +158,16 @@ Buka `http://localhost:8000` di peramban. Peta tetap memerlukan internet karena 
 
 ### Sitasi
 
-Jika Anda memakai portal atau peta ini, mohon sitasi sebagai berikut. Sitasi artikel ilmiah terkait akan ditambahkan setelah terbit.
+Jika Anda memakai portal atau peta ini, mohon sitasi artikel berikut. Artikel ini sedang dalam proses penelaahan (*under review*) di jurnal *Discover Education*. Sitasi akan diperbarui dengan volume, nomor artikel, dan DOI setelah terbit.
 
-> Zain, M. W. K. (2026). *DroughtMap Edu: Peta edukasi indikator kekeringan NDDI berbasis Google Earth Engine* [Perangkat lunak]. GitHub. https://github.com/wahyukzain/Dashboard-Kekeringan
+> Zain, M. W. K., Purwanto, Tanjung, A., & Purba, C. T. (2026). Developing an interactive digital map using Google Earth Engine to support drought disaster education for senior high school students in the Madura region of Indonesia. *Discover Education*. Naskah sedang ditelaah (*under review*).
 
 ```bibtex
-@software{zain_droughtmap_edu_2026,
-  author = {Zain, Moh. Wahyu Kurniawan},
-  title  = {DroughtMap Edu: An educational map of the NDDI drought indicator built on Google Earth Engine},
-  year   = {2026},
-  url    = {https://github.com/wahyukzain/Dashboard-Kekeringan}
+@unpublished{zain2026droughtmap,
+  author = {Zain, Moh. Wahyu Kurniawan and Purwanto and Tanjung, Ardyanto and Purba, Corrie Teresia},
+  title  = {Developing an Interactive Digital Map Using Google Earth Engine to Support Drought Disaster Education for Senior High School Students in the Madura Region of Indonesia},
+  note   = {Manuscript under review, Discover Education},
+  year   = {2026}
 }
 ```
 
@@ -220,7 +218,6 @@ Three spatial extents should be kept apart:
 | Resource | Address |
 | --- | --- |
 | DroughtMap Edu portal | https://wahyukzain.github.io/Dashboard-Kekeringan/ |
-| Interactive map (GEE App) | https://ee-kurniawanwahyu669.projects.earthengine.app/view/dashboard-kekeringan |
 | Portal source code | https://github.com/wahyukzain/Dashboard-Kekeringan |
 
 ### Portal pages
@@ -239,7 +236,7 @@ The portal is written in Indonesian.
 
 ### Using the map
 
-1. Open the **Dashboard Peta** page of the portal, or open the GEE App directly.
+1. Open the **Dashboard Peta** (map dashboard) page of the portal.
 2. **Step 1, choose a period.** Select a year (2020–2024) and one of four months: May (onset of the dry season), August (start of its peak), September (driest month) or October (end of the dry season).
 3. **Step 2, choose a location.** Select *Seluruh Jawa Timur* (all of East Java) or one regency or city, then press **TAMPILKAN KONDISI WILAYAH** (show conditions). Red shows high NDDI (drier) and green shows low NDDI (wetter).
 4. **Step 3, sample an area.** Draw an area with **Kotak** (rectangle) or **Polygon**. Press **Geser Peta** to pan without drawing and **Hapus Kotak** to start again.
@@ -349,16 +346,16 @@ Open `http://localhost:8000` in a browser. The map still needs an internet conne
 
 ### Citation
 
-If you use the portal or the map, please cite it as follows. The citation of the related journal article will be added after publication.
+If you use the portal or the map, please cite the following article. It is currently under review at *Discover Education*. The citation will be updated with the volume, article number and DOI after publication.
 
-> Zain, M. W. K. (2026). *DroughtMap Edu: An educational map of the NDDI drought indicator built on Google Earth Engine* [Computer software]. GitHub. https://github.com/wahyukzain/Dashboard-Kekeringan
+> Zain, M. W. K., Purwanto, Tanjung, A., & Purba, C. T. (2026). Developing an interactive digital map using Google Earth Engine to support drought disaster education for senior high school students in the Madura region of Indonesia. *Discover Education*. Manuscript under review.
 
 ```bibtex
-@software{zain_droughtmap_edu_2026,
-  author = {Zain, Moh. Wahyu Kurniawan},
-  title  = {DroughtMap Edu: An educational map of the NDDI drought indicator built on Google Earth Engine},
-  year   = {2026},
-  url    = {https://github.com/wahyukzain/Dashboard-Kekeringan}
+@unpublished{zain2026droughtmap,
+  author = {Zain, Moh. Wahyu Kurniawan and Purwanto and Tanjung, Ardyanto and Purba, Corrie Teresia},
+  title  = {Developing an Interactive Digital Map Using Google Earth Engine to Support Drought Disaster Education for Senior High School Students in the Madura Region of Indonesia},
+  note   = {Manuscript under review, Discover Education},
+  year   = {2026}
 }
 ```
 
